@@ -1,0 +1,157 @@
+ /* h3{
+      text-transform: capitalize;
+    } 
+
+
+
+     
+/* 
+      h1{
+  color:bisque;
+  font-size: 10rem;
+  font-weight: 300;
+}  */ 
+
+
+
+/* 
+ #main {
+    display: flex;
+         justify-content: center;
+  align-items: center;
+
+  padding: 50px;
+
+        width: 100%;
+        height: 100%;
+        background-color: #222;
+        display: inline-block;
+      } 
+
+
+       
+
+       
+
+input{
+  display: none;
+} 
+
+
+      #btn{
+
+  padding:12px 22px;
+  background-color:red;
+  border-radius: 7px;
+  color: white;
+  font-weight: 600;
+ 
+} 
+
+        #btn:hover{
+  background-color:rgb(19, 200, 19);
+}   */
+
+      /* .card {
+        max-width: 200px;
+        color:black;
+        padding: 40px;
+        border: 2px solid yellow;
+        border-radius: 10px;
+        display: inline-block;
+      }
+
+      .profile {
+        width: 50px;
+        height: 50px;
+
+        border-radius: 50%;
+
+        margin-bottom: 10px;
+        overflow: hidden;
+      }
+
+      .profile img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .card h5 {
+        margin-top: 5px;
+      }
+      .card p {
+        font-size: 12px;
+        margin-top: 10px;
+      }
+        */
+
+
+
+
+
+
+
+/*         
+     html,
+      body {
+        width: 100%;
+        height: 100%;
+      }
+
+
+      * {
+        margin: 0;
+
+        box-sizing: border-box;
+
+        font-family: "Gilroy";
+      }
+
+
+      body{
+        position: relative;
+        overflow: hidden;
+      }
+
+      #abcd{
+        position: absolute;
+        transition: all cubic-bezier(0.19, 1, 0.22, 1).5s;
+        width: 400px;
+        height: 400px;
+        background-color: red;
+      } */
+
+
+
+
+      #main{
+width:100%;
+height: 100%;
+background-color: blue;
+
+      }
+
+      #nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        width: 100%;
+        height: 100%;
+        background-color: brown;
+        
+      }
+
+      button{
+        padding: 12px 22px;
+        border-radius: 5px;
+        background-color: red;
+        border:navajowhite;
+
+      
+      }
+
+
+      .lt{
+        text-decoration: line-through;
+      }
