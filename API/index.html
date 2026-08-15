@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div
+      class="bg-gray-900 min-h-screen flex flex-col items-center justify-center p-6 gap-8"
+    >
+      <div
+        class="users flex items-center justify-center gap-4 flex-wrap w-full"
+      ></div>
+      <button
+        id="refreshBtn"
+        class="flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-lg shadow-lg transition duration-200"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-7 w-7"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 4v6h6M20 20v-6h-6M5 19a9 9 0 1 0 1-14.94"
+          />
+        </svg>
+        Refresh
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
