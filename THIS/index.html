@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>User Manager</title>
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>User Manager</h1>
+
+      <form>
+        <input type="text" id="name" placeholder="Enter Name" required />
+
+        <input type="text" id="role" placeholder="Enter Role" required />
+
+        <input type="text" id="image" placeholder="Enter Image URL" required />
+
+        <textarea id="bio" placeholder="Enter Bio" required></textarea>
+
+        <button type="submit">Add User</button>
+      </form>
+
+      <div class="users">
+        <h2>Users</h2>
+
+        <div id="user-list"></div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
